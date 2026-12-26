@@ -221,3 +221,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- AI CCTV Surveillance project ----
+# Environment variable files (may hold camera passwords)
+.env.*
+!.env.example
+
+# Runtime data: CCTV videos, database, snapshots (keep only the empty folder)
+/data/*
+!/data/.gitkeep
+
+# Downloaded or converted AI models (keep only the empty folder)
+/models/*
+!/models/.gitkeep
+
+# The same file types if saved outside data/ or models/ by mistake
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.webm
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+snapshots/
+*.pt
+*.onnx
+*_openvino_model/
