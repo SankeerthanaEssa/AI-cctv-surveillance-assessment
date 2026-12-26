@@ -1,21 +1,26 @@
 # Dependencies for Python 3.11.
-# "~=8.4" means: 8.4 or newer, but below the next major version (9.0).
+# "~=8.4.259" means: 8.4.259 or newer, but below 8.5.
 
 # --- Video and numbers ---
 opencv-python>=4.10,<5     # Read videos/cameras, draw boxes, check zones
 numpy>=2.0,<2.5            # Array maths (NumPy 2.5 needs Python 3.12)
 
 # --- AI ---
-ultralytics~=8.4           # YOLO Nano detection; includes ByteTrack. Also installs PyTorch
-lap~=0.5.12                # Matching maths needed by ByteTrack
+ultralytics~=8.4.259       # YOLO Nano detection; includes ByteTrack. Also installs PyTorch
 openvino~=2026.5           # Runs the YOLO and Re-ID models efficiently on Intel hardware
 
 # --- API ---
-fastapi~=0.168.5           # Web API; will also serve the dashboard
+fastapi~=0.168.5           # Web API
 uvicorn~=0.58.0            # Web server that runs FastAPI
 
 # --- Database ---
-sqlalchemy~=2.1            # Work with SQLite using Python classes (SQLite ships with Python)
+sqlalchemy~=2.1            # Work with PostgreSQL using Python classes
+psycopg[binary]~=3.3       # PostgreSQL driver used by SQLAlchemy
+python-dotenv~=1.2         # Reads database credentials from the .env file
+
+# --- Uploads ---
+psutil>=7,<8               # Free memory, and whether the pipeline still runs (comes with ultralytics)
 
 # --- Testing ---
 pytest~=9.2                # Runs the tests
+httpx2~=2.18               # Lets the tests call the API

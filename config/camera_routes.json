@@ -1,0 +1,3 @@
+[
+  { "from": "cam1", "to": "cam2", "min_seconds": 2, "max_seconds": 300 }
+]

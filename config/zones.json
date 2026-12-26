@@ -1,0 +1,38 @@
+{
+  "cam1": [
+    {
+      "name": "left_floor",
+      "polygon": [[0.0, 0.75], [0.4, 0.75], [0.4, 1.0], [0.0, 1.0]],
+      "restricted": false
+    },
+    {
+      "name": "right_floor",
+      "polygon": [[0.6, 0.75], [1.0, 0.75], [1.0, 1.0], [0.6, 1.0]],
+      "restricted": true
+    }
+  ],
+  "cam2": [
+    {
+      "name": "doorway_floor",
+      "polygon": [[0.35, 0.65], [0.65, 0.65], [0.7, 0.9], [0.3, 0.9]],
+      "restricted": true
+    },
+    {
+      "name": "left_floor",
+      "polygon": [[0.0, 0.7], [0.28, 0.7], [0.28, 1.0], [0.0, 1.0]],
+      "restricted": false
+    }
+  ],
+  "warehouse": [
+    {
+      "name": "pallet_aisle",
+      "polygon": [[0.34, 0.72], [0.62, 0.72], [0.82, 1.0], [0.4, 1.0]],
+      "restricted": true
+    },
+    {
+      "name": "shelf_corner",
+      "polygon": [[0.62, 0.4], [0.95, 0.4], [0.95, 0.7], [0.62, 0.7]],
+      "restricted": false
+    }
+  ]
+}

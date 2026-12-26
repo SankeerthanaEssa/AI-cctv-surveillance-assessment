@@ -1,0 +1,5 @@
+[
+  { "name": "cam1", "source": "data/cam1.mp4" },
+  { "name": "cam2", "source": "data/cam2.mp4" },
+  { "name": "warehouse", "source": "data/warehouse.mp4" }
+]

@@ -249,3 +249,9 @@ snapshots/
 *.pt
 *.onnx
 *_openvino_model/
+
+# Log written by the Intel graphics driver when the GPU is used
+kernel.errors.txt
+
+# Dashboard packages (installed with npm)
+node_modules/
